@@ -10,7 +10,7 @@ An examples is available in the change [#1](https://github.com/BSidesMUC/bsidesm
 
 ## Add Recordings to a talk
 * Update the talk markdown file in _talks 
-** In the header section update recording_uri parameter
+  * In the header section update recording_uri parameter
 
 
 
